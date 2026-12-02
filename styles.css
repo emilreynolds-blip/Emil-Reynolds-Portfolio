@@ -84,3 +84,6 @@
 #leadership{padding-bottom:30px}#past-current{padding-top:30px}
 }
 @media screen and (max-width:760px){.leadership .profile-links{grid-template-columns:1fr;gap:0}.leadership{row-gap:22px}#leadership{padding-bottom:24px}#past-current{padding-top:24px}}
+
+/* Balance the expanded biography with the portrait column. */
+@media screen and (min-width:1001px){.leadership{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}}
