@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "leading-human-centered-ai-transformation",
+    "title": "Leading Human Centered AI Transformation",
+    "date": "2026-11-27",
+    "topics": ["Artificial Intelligence", "Organizational Development"],
+    "summary": "A practical approach to AI adoption that connects workforce trust, accountable human decisions, and measurable improvements to work.",
+    "abstract": "AI adoption changes how people work, make decisions, and share responsibility. This paper treats that transition as an organizational development challenge. It proposes a bounded pilot with clear decision authority, authorized information practices, workforce participation, and ongoing evaluation. Leaders are encouraged to assess the whole workflow, including verification effort, material errors, user confidence, and information risk, before deciding whether to scale, revise, or stop.",
+    "takeaways": [
+      "Begin with a specific task and a measured baseline before selecting or expanding an AI tool.",
+      "Give people clear review responsibilities and a practical way to challenge unreliable outputs.",
+      "Evaluate quality, verification time, workforce experience, and risk alongside productivity."
+    ],
+    "document": "Leading Human Centered AI Transformation"
+  },
+  {
+    "slug": "institutional-integrity-under-pressure",
+    "title": "Institutional Integrity Under Pressure",
+    "date": "2026-11-24",
+    "topics": ["Leadership", "Organizational Development"],
+    "summary": "How transparent authority, fair processes, independent review, and protected reporting support integrity during organizational change.",
+    "abstract": "Values statements alone cannot resolve the competing obligations leaders face in sensitive or resource constrained institutions. This paper examines the management systems that shape ethical decisions, including transparent authority, fair personnel practices, independent review, and consistent consequences. It proposes an organizational development model for handling ethical pressure during crisis and change, illustrated through a hypothetical procurement dilemma and a 90 day diagnostic approach. The emphasis is on making responsible conduct possible through everyday management practice.",
+    "takeaways": [
+      "Make decision authority, obligations, conflicts of interest, and review responsibilities visible.",
+      "Support ethical conduct with fair processes, protected reporting, and consistent consequences.",
+      "Assess how integrity controls operate in practice rather than counting written policies."
+    ],
+    "document": "Institutional Integrity Under Pressure"
+  },
+  {
+    "slug": "from-innovation-to-institutional-adoption",
+    "title": "From Innovation To Institutional Adoption",
+    "date": "2026-11-21",
+    "topics": ["Innovation", "Organizational Development"],
+    "summary": "Moving promising technology beyond the demonstration through accountable ownership, evidence gates, and readiness for sustained use.",
+    "abstract": "A successful experiment does not automatically create a capability an organization can field, support, and improve. This paper examines the managerial gap between demonstration and adoption. It proposes a transition model built around operational problems, accountable ownership, evidence gates, user participation, and readiness for integration and sustainment. A 90 day pilot shows how teams can prepare a documented decision to scale, sustain, adapt, or stop. The framework is a practitioner proposal rather than an official acquisition process.",
+    "takeaways": [
+      "Assign an accountable transition owner when an experiment is approved.",
+      "Evaluate training, integration, support, resources, and user readiness alongside technical results.",
+      "Close each pilot with a documented disposition and named responsibility for the next decision."
+    ],
+    "document": "From Innovation to Institutional Adoption"
+  },
+  {
+    "slug": "leading-through-complexity",
+    "title": "Leading Through Complexity",
+    "date": "2026-11-19",
+    "topics": ["Leadership", "Organizational Development"],
+    "summary": "A leadership framework connecting clear intent, explicit decision rights, disciplined learning, and responsible initiative.",
+    "abstract": "Organizations facing uncertainty need more than a request to move faster. They need clear purpose, distributed authority, disciplined learning, and accountability. This paper translates mission command principles into a management framework for consequential decisions made with incomplete information. It proposes explicit decision rights, escalation boundaries, learning routines, a 90 day pilot, and measures of organizational adaptability. Leaders retain responsibility for providing the context, resources, and safeguards that make responsible initiative possible.",
+    "takeaways": [
+      "State the desired outcome, constraints, and acceptable tradeoffs in plain language.",
+      "Define who can decide, who must be consulted, and when a decision must be escalated.",
+      "Use learning reviews with named actions and measure decision quality as well as speed."
+    ],
+    "document": "Leading Through Complexity"
+  }
+]

@@ -1,39 +1,40 @@
-# Emil Reynolds — Executive Portfolio
+# Emil S. Reynolds Portfolio
 
-Responsive, dependency-free static portfolio for executive recruiting, consulting, and technology products.
+Live website: https://emilreynolds-blip.github.io/Emil-Reynolds-Portfolio/
 
-**Repository:** https://github.com/emilreynolds-blip/Emil-Reynolds-Portfolio
+This static portfolio uses GitHub Pages and has no paid dependencies or required external APIs.
 
-**Expected GitHub Pages URL after enabling Pages:** https://emilreynolds-blip.github.io/Emil-Reynolds-Portfolio/
+## Research And Perspectives (New Papers)
 
-## Turn on hosting (one-time)
+The homepage shows the three most recent papers. `research-and-perspectives.html` lists all papers in this collection, newest first, with topic filters. Each paper has a permanent page containing a summary, abstract, key takeaways, and links to its PDF and Word editions.
 
-1. Open **Settings → Pages** in this repository: https://github.com/emilreynolds-blip/Emil-Reynolds-Portfolio/settings/pages
-2. Under **Build and deployment**, select **Deploy from a branch**.
-3. Choose branch **main**, folder **/(root)**, then **Save**.
-4. Wait for deployment status to show success, then open the Pages URL above.
+Existing technology and organizational development archives remain available from `papers.html`, `research.html`, and `organizational-development.html`.
 
-Note: Since this is a project repository (not the special `emilreynolds-blip.github.io` repository), the site lives at the subpath `/Emil-Reynolds-Portfolio/`.
+## Adding A White Paper
 
-## Update content safely
+1. Place the approved PDF and Word documents in `documents/`. Both files should have the same base filename.
+2. Add an entry to `publications.json`, using an existing entry as the pattern. Supply its title, publication date, topics, summary, abstract, key takeaways, document filename without the extension, and a unique URL slug.
+3. Run `node scripts/build-publications.cjs` from this folder. The script regenerates the homepage cards, complete collection, and individual paper pages. It checks that both document formats exist. Dates use the `YYYY-MM-DD` format and determine publication order.
+4. Review the resulting pages. Commit the changed files and both documents to `main`. GitHub Pages publishes the updated website through the existing deployment process.
 
-- `index.html` — text, sections, project information and metadata.
-- `styles.css` — responsive design and brand colors.
-- `script.js` — mobile menu, project filtering, footer year, public contact details.
-- `assets/favicon.svg` — brand icon.
-- `assets/social-preview.svg` — social artwork.
-- `.nojekyll` — bypasses Jekyll processing.
+You can also provide the paper in this chat and request that it be added and published. Review and approve the paper itself before public release. No posting schedule or subscription service is required.
 
-To activate the contact buttons, edit `SITE_CONFIG.email` and `SITE_CONFIG.linkedin` at the top of `script.js`. They are blank for privacy. Add only contact information intended to be **public**.
+The metadata file is the source for the new collection. Keep the generation script and metadata together when copying the website. The published pages work without running a server or installing dependencies. Topic filtering requires browser JavaScript; all papers and downloads remain accessible without it.
 
-## Publishing / security review
+## Other Pages
 
-Before advertising this website publicly:
-- [ ] Review the wording of all former employers, military service, consulting roles, and technology products.
-- [ ] Verify rights to describe patents, Puca, DIB-X, Banzai, EW/RF work, and related intellectual property.
-- [ ] Do not share proprietary, classified, controlled, sensitive customer or export-restricted details.
-- [ ] Add a publicly approved résumé and headshot if desired.
-- [ ] Enter a public email and LinkedIn URL only with approval.
-- [ ] Test on a phone and laptop.
+Project details: `dib-x.html`, `puca.html`, `rscu.html`, and `puca-guard.html`.
 
-The site makes no commitment to an external analytics service or paid vendor. Specific dollar results and patent identifiers are intentionally left out pending verification.
+Professional profile: `career.html`, `education.html`, `resume.html`, `patents.html`, and `impact.html`.
+
+Additional writing: `insights.html`.
+
+## Content And Rights
+
+Career, education, contact information, and LinkedIn come from the supplied executive résumé. Project milestones come from the supplied development records. Issued patents and SBIR awards are identified separately from original software and writing. DIB-X is attributed to Emil S. Reynolds as an independent development.
+
+Original software and white papers are presented as proprietary and copyrighted. Paper dates and document contents are preserved. Short summaries and proposed takeaways should be checked against the full manuscript before publishing a new entry.
+
+## Verification
+
+The repository contains static HTML, CSS, JavaScript, an author photograph, and the complete PDF and Word document library. Verify internal links and anchors, paper ordering, topic filters, mobile layout, and downloads whenever publication content changes.
