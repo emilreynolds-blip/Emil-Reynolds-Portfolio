@@ -1,5 +1,19 @@
 [
   {
+    "slug": "when-bad-news-travels-slowly",
+    "title": "When Bad News Travels Slowly",
+    "date": "2026-12-05",
+    "topics": ["Leadership", "Organizational Development"],
+    "summary": "A proposed framework for tracing concerns from recognition to verified correction, measuring learning delays and overdue organizational obligations.",
+    "abstract": "Organizations can acknowledge a concern while the underlying condition remains unresolved. This paper proposes an integrated framework connecting the Concern To Correction Cycle, Organizational Learning Latency, Organizational Learning Debt, and an Organizational Learning Maturity Model. It distinguishes administrative closure from evidence that a response was adequate, and links each concern to decision authority, timing, corrective work, and verification. Worked examples, testable propositions, and a pilot design illustrate the approach. The measures and governance architecture are proposed operational definitions that require evaluation, rather than validated findings.",
+    "takeaways": [
+      "Keep each material concern connected to accepted decision ownership, an authorized response, and evidence of an adequate outcome.",
+      "Measure recognition to verification time alongside decision windows, overdue exposure, and recurrence.",
+      "Preserve the history of rejected and reopened concerns, protect reporting channels, and evaluate evidence quality alongside speed."
+    ],
+    "document": "When Bad News Travels Slowly"
+  },
+  {
     "slug": "leading-human-centered-ai-transformation",
     "title": "Leading Human Centered AI Transformation",
     "date": "2026-11-27",
